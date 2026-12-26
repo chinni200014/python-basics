@@ -5,5 +5,5 @@ This is repository contains my python programs.
 - Data types
 - operators
 - conditional statements
--Loops
+- Loops
 - Functions
