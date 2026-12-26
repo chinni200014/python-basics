@@ -1,6 +1,6 @@
-#python basics
+# python basics
 This is repository contains my python programs.
-##Topics
+## Topics
 - variables
 - Data types
 - operators
